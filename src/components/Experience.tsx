@@ -5,18 +5,25 @@ import { motion, useScroll, useSpring, useTransform } from "framer-motion";
 
 const experiences = [
   {
+    company: "IndiGo",
+    role: "DATA SCIENCE INTERN",
+    period: "Jun 2026 – Jul 2026",
+    desc: "Worked as a Data Science Intern at IndiGo in Gurugram, building production data pipelines and predictive ML models for flight operations. Deployed a scalable document intelligence pipeline processing 10K+ flight PDFs daily using OCR, document parsing, and rule-based validation, cutting manual processing time from 3 hours to 15 minutes and feeding structured datasets into enterprise analytics. Built a stacking ensemble (CatBoost, LightGBM, XGBoost) incorporating aircraft- and sector-wise clustering alongside temporal feature engineering to predict flight fuel consumption, improving R² from 0.924 to 0.976 over the existing baseline.",
+    tech: "Python, CatBoost, LightGBM, XGBoost, OCR, Document Parsing, Feature Engineering"
+  },
+  {
     company: "Viewr",
     role: "AI ENGINEER INTERN",
     period: "Jun 2025 – Oct 2025",
-    desc: "Worked as an AI Engineer Intern at Viewr, where I designed and deployed intelligent systems for real-world analytics. Built an AI-powered attendance and productivity system using AWS Rekognition with IoU-based tracking and frame sampling, reducing operational costs by 1000x while enabling automated cheating detection. Developed a LangGraph-based autonomous pipeline integrating audio-video streams to analyze customer behavior, sentiment, and sales performance, generating actionable insights similar to CRM analytics platforms.",
-    tech: "AWS Rekognition, LangGraph, IoU Tracking, Python, Computer Vision"
+    desc: "Worked as an AI Engineer Intern at Viewr, designing and deploying computer vision and agentic RAG systems for real-world analytics. Engineered an end-to-end video ETL pipeline replacing per-frame AWS Rekognition and Gemini 2.5 Pro inference with YOLO + DeepSORT tracking and adaptive frame sampling, achieving 96% track retention across multi-object trajectories while cutting compute costs by ~1000×. Architected a LangGraph multi-agentic RAG system with specialized retrieval, reasoning, and CRM analytics agents to analyze audio-video sales interactions, resolving conversational references across 500+ SKUs within 4s response latency.",
+    tech: "LangGraph, YOLO, DeepSORT, Computer Vision, Python, AWS Rekognition, Agentic RAG"
   },
   {
     company: "Matiks",
     role: "AI ENGINEER INTERN",
     period: "Nov 2024 – Jan 2025",
-    desc: "Developed a GenAI-Driven Math Problem Generator using Deepseek-math, GPT-4 and Gemini-2.0-flash for reasoning validation. Optimized costs to $0.65/question by leveraging open-source models. Automated solution pipelines and ensured dynamic difficulty adjustments for better usability. Generated problems across 15 categories with 90% accuracy in validation and complexity analysis. Integrated VertexAI for storing question templates, as well as implementing hybrid search for enhanced retrieval. Enhanced user experience with hint generation and adaptive difficulty using SymPy.",
-    tech: "DeepSeek-Math, GPT-4, Gemini 2.0 Flash, VertexAI, SymPy, Prompt Engineering"
+    desc: "Worked as an AI Engineer Intern at Matiks, building an automated math problem generation and validation engine. Developed a synthesis pipeline combining DeepSeek-Math, GPT-4, and Gemini 2.0 Flash to generate 20K+ verified reasoning templates across 15 categories and tiered difficulty levels, optimizing generation costs to $0.65/question. Integrated Topological Sort dependency checks and SymPy symbolic verification to filter out 97% of invalid algebraic outputs while generating step-by-step hints and adaptive difficulty within 8s per template. Built a Vertex AI template store with hybrid search retrieval for fast semantic lookup and deduplication.",
+    tech: "DeepSeek-Math, Gemini 2.0 Flash, Vertex AI, SymPy, Hybrid Search, Python, GenAI Pipelines"
   },
   {
     company: "Delhi Police",
